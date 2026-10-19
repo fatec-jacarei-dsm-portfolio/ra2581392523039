@@ -130,6 +130,18 @@ window.portfolioData = {
       source: 'personal'
     },
     {
+      id: '14',
+      title: 'Game Pirate Battle',
+      description: {
+        pt: 'Simulador naval de alta performance em 2D desenvolvido com PixiJS, TypeScript, loop desacoplado por Delta Time, Object Pooling, testes E2E com Playwright e resiliência de rede via MSW. Inclui link para jogar diretamente na Vercel.',
+        en: 'High-performance 2D naval simulator built with PixiJS, TypeScript, a Delta Time decoupled game loop, Object Pooling, Playwright E2E tests, and network resilience via MSW. Includes a link to play directly on Vercel.'
+      },
+      tags: ['PixiJS', 'TypeScript', 'React', 'MSW', 'Playwright', 'Vercel'],
+      githubUrl: 'https://github.com/JoaoPedroLuvisariSeveriano/game-pirate-battle',
+      demoUrl: 'https://game-developer-challenge-tau.vercel.app',
+      source: 'personal'
+    },
+    {
       id: '5',
       title: { pt: 'Desafio Game ODS', en: 'SDG Game Challenge' },
       description: {
@@ -539,6 +551,7 @@ window.portfolioTranslations = {
       repo: 'Repositório',
       video: 'Vídeo Demonstrativo',
       watchVideo: 'Assistir no YouTube',
+      playDemo: 'Jogar Demo',
       sourceCode: 'Código Fonte',
       about: 'Sobre o Projeto',
       challenges: 'Desafios',
@@ -696,6 +709,7 @@ window.portfolioTranslations = {
       repo: 'Repository',
       video: 'Demo Video',
       watchVideo: 'Watch on YouTube',
+      playDemo: 'Play Demo',
       sourceCode: 'Source Code',
       about: 'About the Project',
       challenges: 'Challenges',
