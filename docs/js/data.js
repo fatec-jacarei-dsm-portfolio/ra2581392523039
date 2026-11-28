@@ -50,12 +50,15 @@ window.portfolioData = {
   
   skills: [
     { name: 'React', level: 90, category: 'frontend' },
+    { name: 'Vue.js', level: 80, category: 'frontend' },
     { name: 'TypeScript', level: 85, category: 'frontend' },
     { name: 'JavaScript', level: 90, category: 'frontend' },
     { name: 'HTML', level: 95, category: 'frontend' },
     { name: 'CSS', level: 92, category: 'frontend' },
     { name: 'SCSS', level: 85, category: 'frontend' },
     { name: 'Node.js', level: 75, category: 'backend' },
+    { name: 'Ruby', level: 75, category: 'backend' },
+    { name: 'Ruby on Rails', level: 75, category: 'backend' },
     { name: 'Python', level: 70, category: 'backend' },
     { name: 'SQL', level: 72, category: 'backend' },
     { name: 'PLpgSQL', level: 65, category: 'backend' },
@@ -127,6 +130,17 @@ window.portfolioData = {
       },
       tags: ['TypeScript', 'JavaScript', 'Outros'],
       githubUrl: 'https://github.com/JoaoPedroLuvisariSeveriano/Sistema-de-Gestao-Academica',
+      source: 'personal'
+    },
+    {
+      id: '15',
+      title: 'Rails + Vue Task Manager',
+      description: {
+        pt: 'Gerenciador de tarefas full stack em monorepo com API REST em Ruby on Rails 7.2 (API-only), interface reativa em Vue 3 (Composition API), filtros combinados via query params, prevenção de consultas N+1, suíte de testes automatizados com Minitest (38 testes) e ambiente Docker Compose pronto para rodar em um comando.',
+        en: 'Full-stack task manager in a monorepo featuring a Ruby on Rails 7.2 (API-only) REST API, reactive Vue 3 (Composition API) frontend, combined query-param filters, N+1 query prevention, automated Minitest suite (38 tests), and a one-command Docker Compose setup.'
+      },
+      tags: ['Ruby on Rails', 'Vue 3', 'PostgreSQL', 'TailwindCSS', 'Docker', 'Minitest'],
+      githubUrl: 'https://github.com/JoaoPedroLuvisariSeveriano/rails-vue-task-manager',
       source: 'personal'
     },
     {

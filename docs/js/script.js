@@ -720,7 +720,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Lista de todos os comandos
   function getCommands() {
     const isPt = currentLanguage === 'pt';
-    return [
+    const baseCommands = [
       {
         icon: '🏠',
         title: isPt ? 'Ir para o Início' : 'Go to Home',
@@ -735,6 +735,11 @@ document.addEventListener('DOMContentLoaded', () => {
         icon: '💼',
         title: isPt ? 'Ir para Área Profissional' : 'Go to Professional',
         action: () => scrollToSection('profissional')
+      },
+      {
+        icon: '⚡',
+        title: isPt ? 'Ir para Habilidades' : 'Go to Skills',
+        action: () => scrollToSection('habilidades')
       },
       {
         icon: '💻',
@@ -773,15 +778,47 @@ document.addEventListener('DOMContentLoaded', () => {
         action: () => scrollToSection('contato')
       }
     ];
+
+    const projectCommands = (window.portfolioData.projects || []).map(proj => {
+      const projTitle = typeof proj.title === 'object' ? (proj.title[currentLanguage] || proj.title.pt) : proj.title;
+      return {
+        icon: '🚀',
+        title: `${isPt ? 'Projeto:' : 'Project:'} ${projTitle}`,
+        keywords: (proj.tags || []).join(' '),
+        action: () => {
+          scrollToSection('projetos');
+          window.openProjectModal(proj.id);
+        }
+      };
+    });
+
+    const categoryLabels = {
+      frontend: 'Frontend',
+      backend: 'Backend',
+      tools: isPt ? 'Ferramentas' : 'Tools'
+    };
+
+    const skillCommands = (window.portfolioData.skills || [])
+      .filter(s => s.category !== 'soft')
+      .map(s => ({
+        icon: '🛠️',
+        title: `Skill: ${s.name} (${categoryLabels[s.category] || s.category})`,
+        keywords: s.name === 'Vue.js' ? 'Vue 3 VueJS Frontend' : (s.name === 'Ruby on Rails' ? 'Rails RoR Backend API' : s.category),
+        action: () => scrollToSection('habilidades')
+      }));
+
+    return [...baseCommands, ...projectCommands, ...skillCommands];
   }
 
   // Renderiza comandos
   function renderCommands(query) {
     if (!commandList) return;
     
+    const normalizedQuery = query.trim().toLowerCase();
     const allCmds = getCommands();
     const filtered = allCmds.filter(cmd => 
-      cmd.title.toLowerCase().includes(query.toLowerCase())
+      cmd.title.toLowerCase().includes(normalizedQuery) ||
+      (cmd.keywords && cmd.keywords.toLowerCase().includes(normalizedQuery))
     );
 
     if (filtered.length === 0) {
@@ -1059,7 +1096,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const isPt = currentLanguage === 'pt';
       container.innerHTML = `
         <div class="github-stat-card">
-          <div class="github-stat-value">26</div>
+          <div class="github-stat-value">27</div>
           <div class="github-stat-label">${isPt ? 'Meus Repositórios' : 'My Repositories'}</div>
         </div>
       `;
