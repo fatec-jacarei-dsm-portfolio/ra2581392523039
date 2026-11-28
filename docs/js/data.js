@@ -98,15 +98,16 @@ window.portfolioData = {
       source: 'etec'
     },
     {
-      id: '2',
-      title: 'ABP FATEC 1 – AgriRS-Lab',
+      id: '16',
+      title: 'ABP FATEC 3 – Green Byte',
       description: {
-        pt: 'O projeto ABP (Aprendizagem Baseada em Projeto), desenvolvido como atividade do 1° semestre do curso de Desenvolvimento de Software Multiplataforma da Fatec Jacareí, tem como objetivo criar um website para o Laboratório de Sensoriamento Remoto Agrícola do INPE (AgriRS Lab).\n\nO site busca:\n• Centralizar informações importantes sobre o laboratório.\n• Ampliar a visibilidade das pesquisas e projetos do AgriRS Lab.\n• Facilitar o acesso do público às iniciativas e atividades do laboratório.\n• Divulgar informações sobre a equipe, áreas de atuação, publicações científicas, oportunidades de trabalho e formas de contato.\n\nO projeto contribui para manter as atividades e descobertas científicas atualizadas para a comunidade e promove a divulgação do laboratório para interessados em conhecer ou colaborar com o trabalho desenvolvido.',
-        en: 'The ABP project (Project-Based Learning), developed as a 1st-semester activity of the Multiplatform Software Development course at Fatec Jacareí, aims to create a website for INPE\'s Agricultural Remote Sensing Laboratory (AgriRS Lab).\n\nThe site seeks to:\n• Centralize important information about the laboratory.\n• Expand visibility for AgriRS Lab research and projects.\n• Facilitate public access to lab initiatives and activities.\n• Disseminate details about the team, fields of work, scientific publications, job opportunities, and contact methods.\n\nThe project contributes to keeping scientific activities and discoveries up to date for the community and promotes the lab to those interested in knowing or collaborating with their work.'
+        pt: 'Plataforma full stack desenvolvida no 3º semestre de DSM na Fatec Jacareí (ABP GreenER — UniLaunch) para monitorar e estimar o consumo de energia (kWh) e emissões de carbono (gCO₂e) de serviços em execução. Realiza descoberta automática e coleta periódica de métricas (CPU, memória, disco e rede) integradas à intensidade de carbono regional, com dashboard de indicadores, histórico, ranking, comparação entre serviços e mapa.',
+        en: 'Full-stack platform developed in the 3rd semester of DSM at Fatec Jacareí (ABP GreenER — UniLaunch) to monitor and estimate energy consumption (kWh) and carbon emissions (gCO₂e) of running services. Features automated service discovery and scheduled metric collection (CPU, memory, disk, and network) integrated with regional carbon intensity, plus a dashboard with KPIs, history, rankings, service comparison, and map view.'
       },
-      tags: ['HTML', 'CSS', 'JavaScript'],
-      githubUrl: 'https://github.com/KaimanByte/AgriRS-Lab',
-      youtubeUrl: 'https://www.youtube-nocookie.com/embed/jQnsITIP0jw',
+      tags: ['NestJS', 'React', 'TypeScript', 'PostgreSQL', 'Drizzle ORM', 'Docker'],
+      githubUrl: 'https://github.com/KaimanByte/Green-Byte',
+      demoUrl: 'https://green-byte-six.vercel.app/',
+      docsUrl: 'https://green-byte.onrender.com/api/docs',
       source: 'fatec'
     },
     {
@@ -119,6 +120,18 @@ window.portfolioData = {
       tags: ['JavaScript', 'TypeScript', 'React', 'HTML', 'CSS'],
       githubUrl: 'https://github.com/KaimanByte/Conecta-Fatec-Jacarei',
       youtubeUrl: 'https://www.youtube-nocookie.com/embed/1fbtvei8AE8?start=39',
+      source: 'fatec'
+    },
+    {
+      id: '2',
+      title: 'ABP FATEC 1 – AgriRS-Lab',
+      description: {
+        pt: 'O projeto ABP (Aprendizagem Baseada em Projeto), desenvolvido como atividade do 1° semestre do curso de Desenvolvimento de Software Multiplataforma da Fatec Jacareí, tem como objetivo criar um website para o Laboratório de Sensoriamento Remoto Agrícola do INPE (AgriRS Lab).\n\nO site busca:\n• Centralizar informações importantes sobre o laboratório.\n• Ampliar a visibilidade das pesquisas e projetos do AgriRS Lab.\n• Facilitar o acesso do público às iniciativas e atividades do laboratório.\n• Divulgar informações sobre a equipe, áreas de atuação, publicações científicas, oportunidades de trabalho e formas de contato.\n\nO projeto contribui para manter as atividades e descobertas científicas atualizadas para a comunidade e promove a divulgação do laboratório para interessados em conhecer ou colaborar com o trabalho desenvolvido.',
+        en: 'The ABP project (Project-Based Learning), developed as a 1st-semester activity of the Multiplatform Software Development course at Fatec Jacareí, aims to create a website for INPE\'s Agricultural Remote Sensing Laboratory (AgriRS Lab).\n\nThe site seeks to:\n• Centralize important information about the laboratory.\n• Expand visibility for AgriRS Lab research and projects.\n• Facilitate public access to lab initiatives and activities.\n• Disseminate details about the team, fields of work, scientific publications, job opportunities, and contact methods.\n\nThe project contributes to keeping scientific activities and discoveries up to date for the community and promotes the lab to those interested in knowing or collaborating with their work.'
+      },
+      tags: ['HTML', 'CSS', 'JavaScript'],
+      githubUrl: 'https://github.com/KaimanByte/AgriRS-Lab',
+      youtubeUrl: 'https://www.youtube-nocookie.com/embed/jQnsITIP0jw',
       source: 'fatec'
     },
     {
@@ -153,6 +166,7 @@ window.portfolioData = {
       tags: ['PixiJS', 'TypeScript', 'React', 'MSW', 'Playwright', 'Vercel'],
       githubUrl: 'https://github.com/JoaoPedroLuvisariSeveriano/game-pirate-battle',
       demoUrl: 'https://game-developer-challenge-tau.vercel.app',
+      isGame: true,
       source: 'personal'
     },
     {
@@ -566,6 +580,8 @@ window.portfolioTranslations = {
       video: 'Vídeo Demonstrativo',
       watchVideo: 'Assistir no YouTube',
       playDemo: 'Jogar Demo',
+      liveDemo: 'Ver Demo',
+      apiDocs: 'API Docs (Swagger)',
       sourceCode: 'Código Fonte',
       about: 'Sobre o Projeto',
       challenges: 'Desafios',
@@ -724,6 +740,8 @@ window.portfolioTranslations = {
       video: 'Demo Video',
       watchVideo: 'Watch on YouTube',
       playDemo: 'Play Demo',
+      liveDemo: 'Live Demo',
+      apiDocs: 'API Docs (Swagger)',
       sourceCode: 'Source Code',
       about: 'About the Project',
       challenges: 'Challenges',
