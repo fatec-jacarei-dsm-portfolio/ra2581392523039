@@ -622,6 +622,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (modalVideoContainer && modalVideo) {
       if (proj.youtubeUrl) {
         modalVideoContainer.style.display = 'block';
+        const fallbackTitle = typeof proj.title === 'object' ? (proj.title[currentLanguage] || proj.title.pt) : proj.title;
+        modalVideo.title = proj.youtubeTitle || fallbackTitle;
         
         const isLocalFile = window.location.protocol === 'file:';
         const localVideoNotice = document.getElementById('local-video-notice');

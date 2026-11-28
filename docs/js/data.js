@@ -108,6 +108,8 @@ window.portfolioData = {
       githubUrl: 'https://github.com/KaimanByte/Green-Byte',
       demoUrl: 'https://green-byte-six.vercel.app/',
       docsUrl: 'https://green-byte.onrender.com/api/docs',
+      youtubeUrl: 'https://www.youtube-nocookie.com/embed/N0xXI7HD1uw',
+      youtubeTitle: 'GreenByte 3° Sprint - entrega final',
       source: 'fatec'
     },
     {
